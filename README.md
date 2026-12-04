@@ -19,7 +19,7 @@ This repository contains the documentation of the connector. The server itself i
 
 **Full guide (German, with screenshots): [guide/README.md](guide/README.md)** – orders, products, marketplaces, Odoo, shipping, accounting and AI.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/start/teleint-in-5-minuten-dunkel.png"><img src="guide/bilder/start/teleint-in-5-minuten.png" alt="The teleint menu next to the cockpit of an example company (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/start/teleint-in-5-minuten-dunkel.png"><img src="guide/bilder/start/teleint-in-5-minuten.png" alt="The teleint menu next to the cockpit of an example company (test company, customer data greyed out)" width="100%"></picture>
 
 *All screenshots in this repository show teleint with invented example data.*
 
@@ -119,11 +119,11 @@ The guide behind the links is written in German.
 - Cards for open points, so you see what needs doing today.
 - Comparison of your platforms with their payouts.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/kennzahlen-dunkel.png"><img src="guide/bilder/cockpit/kennzahlen.png" alt="Cockpit with the four key figures and the trend (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/kennzahlen-dunkel.png"><img src="guide/bilder/cockpit/kennzahlen.png" alt="Cockpit with the four key figures and the trend (test company, customer data greyed out)" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/wasserfall-dunkel.png"><img src="guide/bilder/cockpit/wasserfall.png" alt="Expense and profit waterfall down to the real net profit (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/wasserfall-dunkel.png"><img src="guide/bilder/cockpit/wasserfall.png" alt="Expense and profit waterfall down to the real net profit (test company, customer data greyed out)" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/ergebnis-je-artikel-dunkel.png"><img src="guide/bilder/cockpit/ergebnis-je-artikel.png" alt="Result per product, expanded: one product per marketplace and country, for example Amazon IT, TikTok DE, Etsy AT (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/ergebnis-je-artikel-dunkel.png"><img src="guide/bilder/cockpit/ergebnis-je-artikel.png" alt="Result per product, expanded: one product per marketplace and country, for example Amazon IT, TikTok DE, Etsy AT (test company, customer data greyed out)" width="100%"></picture>
 
 *Result per product, expanded: one product per marketplace and country, for example Amazon IT, TikTok DE, Etsy AT (invented data)*
 
@@ -138,7 +138,7 @@ More: [Cockpit guide](guide/cockpit/README.md)
 - Invoice drafts per order or as a monthly batch.
 - Refunds and returns in one view, with a credit note in Odoo as far as you allow it.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/bestellungen/bestellung-aufgeklappt-dunkel.png"><img src="guide/bilder/bestellungen/bestellung-aufgeklappt.png" alt="An order opened: order, order & supplier, shipping & invoice, accounting (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/bestellungen/bestellung-aufgeklappt-dunkel.png"><img src="guide/bilder/bestellungen/bestellung-aufgeklappt.png" alt="An order opened: order, order & supplier, shipping & invoice, accounting (test company, customer data greyed out)" width="100%"></picture>
 
 More: [Orders guide](guide/bestellungen/README.md)
 
@@ -191,7 +191,7 @@ More: [Inventory and Odoo guide](guide/warenwirtschaft/README.md)
 - Amazon shipping templates and Etsy shipping profiles in one place.
 - Nothing from this page is sent to Amazon, Odoo or your supplier.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/versand/versand-und-lager-dunkel.png"><img src="guide/bilder/versand/versand-und-lager.png" alt="Shipping and stock with parcel prices and stock tabs (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/versand/versand-und-lager-dunkel.png"><img src="guide/bilder/versand/versand-und-lager.png" alt="Shipping and stock with parcel prices and stock tabs (test company, customer data greyed out)" width="100%"></picture>
 
 More: [Shipping and stock guide](guide/versand/README.md)
 
@@ -205,9 +205,9 @@ More: [Shipping and stock guide](guide/versand/README.md)
 - Exports as DATEV, CSV or Excel for your tax advisor or when you have no Odoo.
 - teleint never makes payments, never reconciles bank statements, never sends e-mails from Odoo, and never deletes anything that was posted.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/abrechnungen-dunkel.png"><img src="guide/bilder/buchhaltung/abrechnungen.png" alt="Amazon settlements with payout check and open points (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/abrechnungen-dunkel.png"><img src="guide/bilder/buchhaltung/abrechnungen.png" alt="Amazon settlements with payout check and open points (test company, customer data greyed out)" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/eingang-dunkel.png"><img src="guide/bilder/buchhaltung/eingang.png" alt="Incoming invoices with the AI’s suggestion and the booking preview (invented data)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/eingang-dunkel.png"><img src="guide/bilder/buchhaltung/eingang.png" alt="Incoming invoices with the AI’s suggestion and the booking preview (test company, customer data greyed out)" width="100%"></picture>
 
 More: [Accounting guide](guide/buchhaltung/README.md)
 

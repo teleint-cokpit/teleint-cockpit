@@ -19,7 +19,7 @@ Dieses Repository enthält die Beschreibung der Anbindung. Den Server betreibt t
 
 **Der ganze Guide mit Bildern: [guide/README.md](guide/README.md)** – Bestellungen, Artikel, Marktplätze, Odoo, Versand, Buchhaltung und KI.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/start/teleint-in-5-minuten-dunkel.png"><img src="guide/bilder/start/teleint-in-5-minuten.png" alt="Das Menü von teleint neben dem Cockpit einer Beispielfirma (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/start/teleint-in-5-minuten-dunkel.png"><img src="guide/bilder/start/teleint-in-5-minuten.png" alt="Das Menü von teleint neben dem Cockpit einer Beispielfirma (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
 *Alle Bilder in diesem Repository zeigen teleint mit erfundenen Beispieldaten.*
 
@@ -119,11 +119,11 @@ Der Guide hinter den Links ist auf Deutsch.
 - Karten mit offenen Punkten, damit du siehst, was heute zu tun ist.
 - Vergleich deiner Plattformen mit ihren Auszahlungen.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/kennzahlen-dunkel.png"><img src="guide/bilder/cockpit/kennzahlen.png" alt="Cockpit mit den vier Kennzahlen und dem Verlauf (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/kennzahlen-dunkel.png"><img src="guide/bilder/cockpit/kennzahlen.png" alt="Cockpit mit den vier Kennzahlen und dem Verlauf (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/wasserfall-dunkel.png"><img src="guide/bilder/cockpit/wasserfall.png" alt="Ausgaben- und Profit-Wasserfall bis zum echten Netto-Profit (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/wasserfall-dunkel.png"><img src="guide/bilder/cockpit/wasserfall.png" alt="Ausgaben- und Profit-Wasserfall bis zum echten Netto-Profit (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/ergebnis-je-artikel-dunkel.png"><img src="guide/bilder/cockpit/ergebnis-je-artikel.png" alt="Ergebnis je Artikel, aufgeklappt: ein Artikel je Marktplatz und Land, zum Beispiel Amazon IT, TikTok DE, Etsy AT (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/cockpit/ergebnis-je-artikel-dunkel.png"><img src="guide/bilder/cockpit/ergebnis-je-artikel.png" alt="Ergebnis je Artikel, aufgeklappt: ein Artikel je Marktplatz und Land, zum Beispiel Amazon IT, TikTok DE, Etsy AT (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
 *Ergebnis je Artikel, aufgeklappt: ein Artikel je Marktplatz und Land, zum Beispiel Amazon IT, TikTok DE, Etsy AT (erfundene Daten)*
 
@@ -138,7 +138,7 @@ Mehr: [Guide Cockpit](guide/cockpit/README.md)
 - Rechnungsentwürfe je Bestellung oder als Monatsstapel.
 - Erstattungen und Retouren in einer Ansicht, mit Gutschrift in Odoo, soweit du das erlaubst.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/bestellungen/bestellung-aufgeklappt-dunkel.png"><img src="guide/bilder/bestellungen/bestellung-aufgeklappt.png" alt="Eine Bestellung aufgeklappt: Bestellung, Auftrag & Lieferant, Versand & Rechnung, Buchhaltung (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/bestellungen/bestellung-aufgeklappt-dunkel.png"><img src="guide/bilder/bestellungen/bestellung-aufgeklappt.png" alt="Eine Bestellung aufgeklappt: Bestellung, Auftrag & Lieferant, Versand & Rechnung, Buchhaltung (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
 Mehr: [Guide Bestellungen](guide/bestellungen/README.md)
 
@@ -191,7 +191,7 @@ Mehr: [Guide Warenwirtschaft](guide/warenwirtschaft/README.md)
 - Amazon-Versandvorlagen und Etsy-Versandprofile an einem Ort.
 - Von dieser Seite geht nichts an Amazon, Odoo oder den Lieferanten.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/versand/versand-und-lager-dunkel.png"><img src="guide/bilder/versand/versand-und-lager.png" alt="Versand und Lager mit Paketpreisen und Lager-Reitern (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/versand/versand-und-lager-dunkel.png"><img src="guide/bilder/versand/versand-und-lager.png" alt="Versand und Lager mit Paketpreisen und Lager-Reitern (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
 Mehr: [Guide Versand und Lager](guide/versand/README.md)
 
@@ -205,9 +205,9 @@ Mehr: [Guide Versand und Lager](guide/versand/README.md)
 - Exporte als DATEV, CSV oder Excel für deinen Steuerberater oder wenn du kein Odoo hast.
 - teleint macht nie Zahlungen, nie Bankabgleich, nie Mails aus Odoo und löscht nie etwas Gebuchtes.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/abrechnungen-dunkel.png"><img src="guide/bilder/buchhaltung/abrechnungen.png" alt="Amazon-Abrechnungen mit Auszahlungsprüfung und offenen Punkten (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/abrechnungen-dunkel.png"><img src="guide/bilder/buchhaltung/abrechnungen.png" alt="Amazon-Abrechnungen mit Auszahlungsprüfung und offenen Punkten (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/eingang-dunkel.png"><img src="guide/bilder/buchhaltung/eingang.png" alt="Eingangsrechnungen mit Vorschlag der KI und Buchungsvorschau (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="guide/bilder/buchhaltung/eingang-dunkel.png"><img src="guide/bilder/buchhaltung/eingang.png" alt="Eingangsrechnungen mit Vorschlag der KI und Buchungsvorschau (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
 Mehr: [Guide Buchhaltung](guide/buchhaltung/README.md)
 
