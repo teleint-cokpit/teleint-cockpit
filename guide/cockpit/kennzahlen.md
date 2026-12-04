@@ -2,9 +2,9 @@
 
 # Kennzahlen im Cockpit
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/kennzahlen-dunkel.png"><img src="../bilder/cockpit/kennzahlen.png" alt="Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/kennzahlen-dunkel.png"><img src="../bilder/cockpit/kennzahlen.png" alt="Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (erfundene Daten der Feinkost GmbH)*
+*Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (erfundene Daten einer Beispielfirma)*
 
 Das Cockpit trägt die Überschrift „Übersicht & Finanz-Cockpit“. Es zeigt Kennzahlen über alle Marktplätze, Einkaufskosten, Gebühren und Deckungsbeitrag. Die Zahlen kommen aus deinen Daten in teleint. Die Seite liest nur.
 

@@ -2,9 +2,9 @@
 
 # Odoo verbinden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/warenwirtschaft/odoo-verbinden-dunkel.png"><img src="../bilder/warenwirtschaft/odoo-verbinden.png" alt="Menü „Warenwirtschaft“, Reiter „Verbindung“ mit den drei Kästen (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/warenwirtschaft/odoo-verbinden-dunkel.png"><img src="../bilder/warenwirtschaft/odoo-verbinden.png" alt="Menü „Warenwirtschaft“, Reiter „Verbindung“ mit den drei Kästen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Warenwirtschaft“, Reiter „Verbindung“ mit den drei Kästen (erfundene Daten der Feinkost GmbH)*
+*Menü „Warenwirtschaft“, Reiter „Verbindung“ mit den drei Kästen (erfundene Daten einer Beispielfirma)*
 
 Auf der Seite **System** unter **Warenwirtschaft** steht die Frage „Wo führst du deine Artikel?“ Wähle die Kachel **Odoo** und klicke auf **Auswählen**. Danach ersetzt der Reiter **Verbindung** die Seite im Menü. Bei jedem Wechsel eines schon gewählten Systems fragt teleint nach. Zuordnungen und geladene Artikel bleiben erhalten, und der Wechsel steht im Protokoll.
 

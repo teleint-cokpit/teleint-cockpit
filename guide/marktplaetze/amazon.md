@@ -2,9 +2,9 @@
 
 # Amazon
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/amazon-dunkel.png"><img src="../bilder/marktplaetze/amazon.png" alt="Kanal-Einstellungen Amazon mit den Kacheln „Daten aus Amazon“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/amazon-dunkel.png"><img src="../bilder/marktplaetze/amazon.png" alt="Kanal-Einstellungen Amazon mit den Kacheln „Daten aus Amazon“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Kanal-Einstellungen Amazon mit den Kacheln „Daten aus Amazon“ (erfundene Daten der Feinkost GmbH)*
+*Kanal-Einstellungen Amazon mit den Kacheln „Daten aus Amazon“ (erfundene Daten einer Beispielfirma)*
 
 Öffne **Marktplätze** und klicke bei Amazon auf **Einstellungen ›**. Die Seite heißt „Shop- & Odoo-Automatisierung“. Mit **Jetzt einmal abrufen** holst du die Bestellungen sofort. Unten steht eine Leiste mit **Änderungen speichern**.
 

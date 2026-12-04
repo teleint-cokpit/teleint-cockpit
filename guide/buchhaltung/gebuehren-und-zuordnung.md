@@ -2,9 +2,9 @@
 
 # Gebühren und Zuordnung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung.png" alt="Seite „Gebühren“ mit „Gebühren ohne Konto“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung.png" alt="Seite „Gebühren“ mit „Gebühren ohne Konto“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Seite „Gebühren“ mit „Gebühren ohne Konto“ (erfundene Daten der Feinkost GmbH)*
+*Seite „Gebühren“ mit „Gebühren ohne Konto“ (erfundene Daten einer Beispielfirma)*
 
 Jede Gebühr braucht ein Konto. Ohne Konto geht die Abrechnung nicht raus. Dafür gibt es die Seiten **Gebühren** und **Zuordnung**.
 

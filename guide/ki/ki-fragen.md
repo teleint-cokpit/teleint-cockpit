@@ -2,9 +2,9 @@
 
 # Der Knopf „✦ KI fragen“
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/ki-fragen-dunkel.png"><img src="../bilder/ki/ki-fragen.png" alt="Cockpit mit geöffnetem Fenster „✦ KI fragen“ und dem Satz zum Kopieren (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/ki-fragen-dunkel.png"><img src="../bilder/ki/ki-fragen.png" alt="Cockpit mit geöffnetem Fenster „✦ KI fragen“ und dem Satz zum Kopieren (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Cockpit mit geöffnetem Fenster „✦ KI fragen“ und dem Satz zum Kopieren (erfundene Daten der Feinkost GmbH)*
+*Cockpit mit geöffnetem Fenster „✦ KI fragen“ und dem Satz zum Kopieren (erfundene Daten einer Beispielfirma)*
 
 Du musst deiner KI nicht erklären, auf welcher Seite du gerade bist. Der Knopf **✦ KI fragen** macht das für dich. Er sitzt auf fast jeder Seite in teleint.
 

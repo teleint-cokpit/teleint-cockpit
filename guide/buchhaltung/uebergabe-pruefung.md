@@ -2,9 +2,9 @@
 
 # Übergabe-Prüfung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/uebergabe-pruefung-dunkel.png"><img src="../bilder/buchhaltung/uebergabe-pruefung.png" alt="Seite „Übergabe-Check“ mit Ampel und Meldungen (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/uebergabe-pruefung-dunkel.png"><img src="../bilder/buchhaltung/uebergabe-pruefung.png" alt="Seite „Übergabe-Check“ mit Ampel und Meldungen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Seite „Übergabe-Check“ mit Ampel und Meldungen (erfundene Daten der Feinkost GmbH)*
+*Seite „Übergabe-Check“ mit Ampel und Meldungen (erfundene Daten einer Beispielfirma)*
 
 Der **Übergabe-Check** (Reiter „Prüfung“) zeigt dir, ob ein Monat sauber übergeben ist. Du wählst einen Monat, und teleint zeigt eine Ampel.
 

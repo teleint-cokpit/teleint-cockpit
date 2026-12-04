@@ -2,9 +2,9 @@
 
 # Liste und Filter
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/liste-und-filter-dunkel.png"><img src="../bilder/bestellungen/liste-und-filter.png" alt="Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/liste-und-filter-dunkel.png"><img src="../bilder/bestellungen/liste-und-filter.png" alt="Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (erfundene Daten der Feinkost GmbH)*
+*Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (erfundene Daten einer Beispielfirma)*
 
 Die Seite **Bestellungen** trägt den Untertitel „Alle Marktplätze und deine Aufträge in Odoo“. Alle Rollen sehen nur die Bestellungen der eigenen Firma. Die Liste ist zum Lesen. Aktionen machst du auf der Bestellkarte.
 

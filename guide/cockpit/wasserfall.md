@@ -2,9 +2,9 @@
 
 # Der Wasserfall: vom Brutto zum echten Netto-Profit
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/wasserfall-dunkel.png"><img src="../bilder/cockpit/wasserfall.png" alt="Verlauf und „Ausgaben- & Profit-Wasserfall“ im Cockpit (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/wasserfall-dunkel.png"><img src="../bilder/cockpit/wasserfall.png" alt="Verlauf und „Ausgaben- & Profit-Wasserfall“ im Cockpit (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Verlauf und „Ausgaben- & Profit-Wasserfall“ im Cockpit (erfundene Daten der Feinkost GmbH)*
+*Verlauf und „Ausgaben- & Profit-Wasserfall“ im Cockpit (erfundene Daten einer Beispielfirma)*
 
 Bruttoumsatz ist nicht das, was du behältst. Der **Ausgaben- & Profit-Wasserfall** im Cockpit zieht Schritt für Schritt alles ab und endet beim „Echten Netto-Profit“.
 

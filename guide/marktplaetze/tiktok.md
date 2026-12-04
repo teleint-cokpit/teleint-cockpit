@@ -2,9 +2,9 @@
 
 # TikTok Shop
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/tiktok-dunkel.png"><img src="../bilder/marktplaetze/tiktok.png" alt="Seite „Zu TikTok übertragen“ mit Artikelliste und Vorschau (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/tiktok-dunkel.png"><img src="../bilder/marktplaetze/tiktok.png" alt="Seite „Zu TikTok übertragen“ mit Artikelliste und Vorschau (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Seite „Zu TikTok übertragen“ mit Artikelliste und Vorschau (erfundene Daten der Feinkost GmbH)*
+*Seite „Zu TikTok übertragen“ mit Artikelliste und Vorschau (erfundene Daten einer Beispielfirma)*
 
 Mit TikTok Shop holt teleint Bestellungen und meldet Sendungsnummern zurück. Du kannst außerdem Amazon-Artikel als Entwurf zu TikTok übertragen.
 

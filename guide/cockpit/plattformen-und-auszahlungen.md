@@ -2,9 +2,9 @@
 
 # Plattformen und Auszahlungen im Cockpit
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/plattformen-und-auszahlungen-dunkel.png"><img src="../bilder/cockpit/plattformen-und-auszahlungen.png" alt="„Plattform-Performance & Auszahlungen“ mit Zeilen je Kanal (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/plattformen-und-auszahlungen-dunkel.png"><img src="../bilder/cockpit/plattformen-und-auszahlungen.png" alt="„Plattform-Performance & Auszahlungen“ mit Zeilen je Kanal (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*„Plattform-Performance & Auszahlungen“ mit Zeilen je Kanal (erfundene Daten der Feinkost GmbH)*
+*„Plattform-Performance & Auszahlungen“ mit Zeilen je Kanal (erfundene Daten einer Beispielfirma)*
 
 Verkaufst du auf mehreren Plattformen, willst du wissen, welche sich lohnt. Dafür gibt es im Cockpit den Abschnitt **Plattform-Performance & Auszahlungen**.
 

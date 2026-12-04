@@ -2,9 +2,9 @@
 
 # eBay
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/ebay-dunkel.png"><img src="../bilder/marktplaetze/ebay.png" alt="Menü „Marktplätze“ mit der eBay-Kachel (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/ebay-dunkel.png"><img src="../bilder/marktplaetze/ebay.png" alt="Menü „Marktplätze“ mit der eBay-Kachel (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Marktplätze“ mit der eBay-Kachel (erfundene Daten der Feinkost GmbH)*
+*Menü „Marktplätze“ mit der eBay-Kachel (erfundene Daten einer Beispielfirma)*
 
 eBay wird nur gelesen. teleint ändert bei eBay nichts und legt dort nichts an.
 

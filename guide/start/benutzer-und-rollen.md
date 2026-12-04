@@ -2,9 +2,9 @@
 
 # Benutzer und Rollen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/benutzer-und-rollen-dunkel.png"><img src="../bilder/start/benutzer-und-rollen.png" alt="KI-Seite, Reiter „Einstellungen und Rechte“, mit Rolle je Verbindung (Beispielfirma Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/benutzer-und-rollen-dunkel.png"><img src="../bilder/start/benutzer-und-rollen.png" alt="KI-Seite, Reiter „Einstellungen und Rechte“, mit Rolle je Verbindung (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*KI-Seite, Reiter „Einstellungen und Rechte“, mit Rolle je Verbindung (Beispielfirma Feinkost GmbH)*
+*KI-Seite, Reiter „Einstellungen und Rechte“, mit Rolle je Verbindung (erfundene Daten einer Beispielfirma)*
 
 In teleint arbeitet nicht nur eine Person. Der Inhaber, Mitarbeiter und dein Steuerberater brauchen unterschiedliche Rechte. Dafür gibt es Rollen und Stufen.
 

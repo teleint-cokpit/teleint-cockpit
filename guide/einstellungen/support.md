@@ -2,9 +2,9 @@
 
 # Support
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/support-dunkel.png"><img src="../bilder/einstellungen/support.png" alt="Menü „Support“ mit Status-Übersicht und Liste der Anfragen (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/support-dunkel.png"><img src="../bilder/einstellungen/support.png" alt="Menü „Support“ mit Status-Übersicht und Liste der Anfragen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Support“ mit Status-Übersicht und Liste der Anfragen (erfundene Daten der Feinkost GmbH)*
+*Menü „Support“ mit Status-Übersicht und Liste der Anfragen (erfundene Daten einer Beispielfirma)*
 
 Die Seite **Support** heißt „Support · KI-Anfragen & Status“. Sie steht ganz unten im Menü. Inhaber und Mitarbeiter dürfen sie nutzen.
 

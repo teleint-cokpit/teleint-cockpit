@@ -2,9 +2,9 @@
 
 # Artikel-Übersicht
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/uebersicht-dunkel.png"><img src="../bilder/artikel/uebersicht.png" alt="Menü „Artikel“ mit vier Kacheln und aufgeklappter Artikelkarte (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/uebersicht-dunkel.png"><img src="../bilder/artikel/uebersicht.png" alt="Menü „Artikel“ mit vier Kacheln und aufgeklappter Artikelkarte (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Artikel“ mit vier Kacheln und aufgeklappter Artikelkarte (erfundene Daten der Feinkost GmbH)*
+*Menü „Artikel“ mit vier Kacheln und aufgeklappter Artikelkarte (erfundene Daten einer Beispielfirma)*
 
 Die Seite **Artikel** sagt es im Kopf: „Odoo ist dein Artikel-Stamm mit allen Varianten. Hier siehst du je Artikel, wo er auf Amazon, TikTok und Etsy angeboten wird, Land für Land.“ Ohne Warenwirtschaft heißt der Stamm „Grunddaten“.
 

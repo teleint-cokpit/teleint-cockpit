@@ -2,9 +2,9 @@
 
 # Etsy
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/etsy-dunkel.png"><img src="../bilder/marktplaetze/etsy.png" alt="Seite „Zu Etsy übertragen“ mit Texten je Sprache und Pflichtangaben (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/etsy-dunkel.png"><img src="../bilder/marktplaetze/etsy.png" alt="Seite „Zu Etsy übertragen“ mit Texten je Sprache und Pflichtangaben (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Seite „Zu Etsy übertragen“ mit Texten je Sprache und Pflichtangaben (erfundene Daten der Feinkost GmbH)*
+*Seite „Zu Etsy übertragen“ mit Texten je Sprache und Pflichtangaben (erfundene Daten einer Beispielfirma)*
 
 Bei Etsy holt teleint Bestellungen, Artikel, Bestand und Abrechnungen. Du kannst Amazon-Angebote als Etsy-Entwurf vorbereiten und die Versandprofile verwalten.
 

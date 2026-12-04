@@ -2,9 +2,9 @@
 
 # Artikel
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/index-dunkel.png"><img src="../bilder/artikel/index.png" alt="Menü „Artikel“ mit Artikelkarten und Marktplatz-Reitern (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/index-dunkel.png"><img src="../bilder/artikel/index.png" alt="Menü „Artikel“ mit Artikelkarten und Marktplatz-Reitern (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Artikel“ mit Artikelkarten und Marktplatz-Reitern (erfundene Daten der Feinkost GmbH)*
+*Menü „Artikel“ mit Artikelkarten und Marktplatz-Reitern (erfundene Daten einer Beispielfirma)*
 
 Unter **Artikel** siehst du, wo jeder Artikel angeboten wird, Land für Land. Odoo ist dabei dein Artikel-Stamm mit allen Varianten. Du ordnest Marktplatz-Artikel deinen Odoo-Artikeln zu, pflegst Preise und Texte, bereitest Amazon-Angebote vor und bittest um Bewertungen. Die Seiten dieses Bereichs gehen das Schritt für Schritt durch.
 

@@ -2,9 +2,9 @@
 
 # Erste Schritte
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/index-dunkel.png"><img src="../bilder/start/index.png" alt="Cockpit mit dem Fenster „Teleint einrichten“ der Beispielfirma Feinkost GmbH" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/index-dunkel.png"><img src="../bilder/start/index.png" alt="Cockpit mit dem Fenster „Teleint einrichten“ einer Beispielfirma (erfundene Daten)" width="100%"></picture>
 
-*Cockpit mit dem Fenster „Teleint einrichten“ der Beispielfirma Feinkost GmbH*
+*Cockpit mit dem Fenster „Teleint einrichten“ einer Beispielfirma (erfundene Daten)*
 
 Hier lernst du teleint in kurzer Zeit kennen. Du siehst, was die Software macht, wie du sie mit fünf Fragen einrichtest und wer in deiner Firma was darf.
 

@@ -2,9 +2,9 @@
 
 # Firma
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/firma-dunkel.png"><img src="../bilder/einstellungen/firma.png" alt="Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/firma-dunkel.png"><img src="../bilder/einstellungen/firma.png" alt="Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (erfundene Daten der Feinkost GmbH)*
+*Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (erfundene Daten einer Beispielfirma)*
 
 Der Reiter **Firma** verweist auf die Firmenprofil-Seite. Ändern darf sie nur der Inhaber.
 

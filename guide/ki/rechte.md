@@ -2,9 +2,9 @@
 
 # KI-Rechte
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/rechte-dunkel.png"><img src="../bilder/ki/rechte.png" alt="Menü „KI“, Reiter „Einstellungen und Rechte“ mit den Schaltern je Menüzeile (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/rechte-dunkel.png"><img src="../bilder/ki/rechte.png" alt="Menü „KI“, Reiter „Einstellungen und Rechte“ mit den Schaltern je Menüzeile (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „KI“, Reiter „Einstellungen und Rechte“ mit den Schaltern je Menüzeile (erfundene Daten der Feinkost GmbH)*
+*Menü „KI“, Reiter „Einstellungen und Rechte“ mit den Schaltern je Menüzeile (erfundene Daten einer Beispielfirma)*
 
 Deine KI bekommt Rechte wie ein neuer Mitarbeiter: Bereich für Bereich und Stufe für Stufe. Was sie darf, entscheidet der Inhaber.
 

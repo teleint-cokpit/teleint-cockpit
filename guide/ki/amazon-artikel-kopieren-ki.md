@@ -2,9 +2,9 @@
 
 # Amazon-Artikel in andere Länder kopieren
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/amazon-artikel-kopieren-ki-dunkel.png"><img src="../bilder/ki/amazon-artikel-kopieren-ki.png" alt="Amazon-Entwürfe „Kopieren nach Italien“ mit Stand je Artikel (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/amazon-artikel-kopieren-ki-dunkel.png"><img src="../bilder/ki/amazon-artikel-kopieren-ki.png" alt="Amazon-Entwürfe „Kopieren nach Italien“ mit Stand je Artikel (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Amazon-Entwürfe „Kopieren nach Italien“ mit Stand je Artikel (erfundene Daten der Feinkost GmbH)*
+*Amazon-Entwürfe „Kopieren nach Italien“ mit Stand je Artikel (erfundene Daten einer Beispielfirma)*
 
 Du verkaufst schon in Deutschland auf Amazon und willst dieselben Artikel auch in Italien, Frankreich oder Spanien anbieten? Mit teleint Cockpit sagst du deiner KI einfach „Kopiere meine Artikel nach Italien“. Sie legt übersetzte Entwürfe an, ergänzt fehlende Angaben und lässt Amazon alles prüfen. Gesendet wird erst, wenn du ja sagst. So bringst du Dutzende Artikel in wenigen Minuten in ein neues Land, statt jeden einzeln in Seller Central anzulegen.
 

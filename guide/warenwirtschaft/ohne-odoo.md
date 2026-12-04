@@ -2,9 +2,9 @@
 
 # Ohne Odoo
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/warenwirtschaft/ohne-odoo-dunkel.png"><img src="../bilder/warenwirtschaft/ohne-odoo.png" alt="Menü „Warenwirtschaft“, Seite „Artikel laden“ mit dem Knopf „Artikel hochladen“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/warenwirtschaft/ohne-odoo-dunkel.png"><img src="../bilder/warenwirtschaft/ohne-odoo.png" alt="Menü „Warenwirtschaft“, Seite „Artikel laden“ mit dem Knopf „Artikel hochladen“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Warenwirtschaft“, Seite „Artikel laden“ mit dem Knopf „Artikel hochladen“ (erfundene Daten der Feinkost GmbH)*
+*Menü „Warenwirtschaft“, Seite „Artikel laden“ mit dem Knopf „Artikel hochladen“ (erfundene Daten einer Beispielfirma)*
 
 Du brauchst Odoo nicht. Auf der Seite **System** unter **Warenwirtschaft** hast du drei weitere Kacheln:
 

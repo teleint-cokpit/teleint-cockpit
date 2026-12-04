@@ -2,9 +2,9 @@
 
 # Einrichtungs-Assistent: fünf Fragen, dann die Aufgabenliste
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/einrichtungs-assistent-dunkel.png"><img src="../bilder/start/einrichtungs-assistent.png" alt="Das Fenster „Teleint einrichten“ im Cockpit mit der Frage zum Sitzland, Beispielfirma Feinkost GmbH" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/einrichtungs-assistent-dunkel.png"><img src="../bilder/start/einrichtungs-assistent.png" alt="Das Fenster „Teleint einrichten“ im Cockpit mit der Frage zum Sitzland, erfundene Daten einer Beispielfirma" width="100%"></picture>
 
-*Das Fenster „Teleint einrichten“ im Cockpit mit der Frage zum Sitzland, Beispielfirma Feinkost GmbH*
+*Das Fenster „Teleint einrichten“ im Cockpit mit der Frage zum Sitzland, erfundene Daten einer Beispielfirma*
 
 Wenn du teleint zum ersten Mal öffnest, musst du nicht wissen, wo du anfangen sollst. Im Cockpit erscheint das Fenster **Teleint einrichten**. Es stellt dir fünf Fragen. Aus deinen Antworten baut teleint eine Liste mit den Schritten, die für dich nötig sind.
 

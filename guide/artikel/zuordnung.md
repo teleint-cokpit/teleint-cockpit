@@ -2,9 +2,9 @@
 
 # Zuordnung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/zuordnung-dunkel.png"><img src="../bilder/artikel/zuordnung.png" alt="Menü „Artikel“, Seite „Artikel-Zuordnung“ mit Statusfilter (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/zuordnung-dunkel.png"><img src="../bilder/artikel/zuordnung.png" alt="Menü „Artikel“, Seite „Artikel-Zuordnung“ mit Statusfilter (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Artikel“, Seite „Artikel-Zuordnung“ mit Statusfilter (erfundene Daten der Feinkost GmbH)*
+*Menü „Artikel“, Seite „Artikel-Zuordnung“ mit Statusfilter (erfundene Daten einer Beispielfirma)*
 
 Die Seite **Zuordnung** (Titel „Artikel-Zuordnung“) beantwortet eine Frage: Welcher Artikel auf dem Marktplatz ist welcher Artikel deiner Warenwirtschaft? teleint sucht zuerst über die EAN, sonst über die SKU. Die SKU auf dem Marktplatz muss dazu dem Code in der Warenwirtschaft gleichen. Was so nicht passt, ordnest du hier zu. In der Warenwirtschaft ändert sich dabei nichts.
 

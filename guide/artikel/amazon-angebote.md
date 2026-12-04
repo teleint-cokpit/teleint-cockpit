@@ -2,9 +2,9 @@
 
 # Amazon-Angebote
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/amazon-angebote-dunkel.png"><img src="../bilder/artikel/amazon-angebote.png" alt="Reiter „Entwürfe“ mit einem Amazon-Entwurf und dem Zähler der Pflichtfelder (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/amazon-angebote-dunkel.png"><img src="../bilder/artikel/amazon-angebote.png" alt="Reiter „Entwürfe“ mit einem Amazon-Entwurf und dem Zähler der Pflichtfelder (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Reiter „Entwürfe“ mit einem Amazon-Entwurf und dem Zähler der Pflichtfelder (erfundene Daten der Feinkost GmbH)*
+*Reiter „Entwürfe“ mit einem Amazon-Entwurf und dem Zähler der Pflichtfelder (erfundene Daten einer Beispielfirma)*
 
 Auf der Seite **Artikel** hat jedes Amazon-Angebot einen Reiter je Land. Dort siehst du Produktinfo, Angebot, Preis, Bestand (FBA und Odoo), Bilder, Beschreibung, Stichpunkte, Maße, Gewicht und die Zuordnung zu Odoo. Mit **Alle Felder neu holen** und **<Land> von Amazon holen** liest teleint die Felder frisch. Das ist nur lesen.
 

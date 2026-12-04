@@ -2,9 +2,9 @@
 
 # KI-Protokoll
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/protokoll-dunkel.png"><img src="../bilder/ki/protokoll.png" alt="Menü „KI“, Reiter „Protokoll“ mit einer Liste von Aufrufen (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/protokoll-dunkel.png"><img src="../bilder/ki/protokoll.png" alt="Menü „KI“, Reiter „Protokoll“ mit einer Liste von Aufrufen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „KI“, Reiter „Protokoll“ mit einer Liste von Aufrufen (erfundene Daten der Feinkost GmbH)*
+*Menü „KI“, Reiter „Protokoll“ mit einer Liste von Aufrufen (erfundene Daten einer Beispielfirma)*
 
 Du willst wissen, was deine KI getan hat? Das Protokoll zeigt es dir. Jeder einzelne Aufruf der KI wird festgehalten, auch reine Lesezugriffe.
 

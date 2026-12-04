@@ -2,9 +2,9 @@
 
 # Bewertungen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/bewertungen-dunkel.png"><img src="../bilder/artikel/bewertungen.png" alt="Bestellkarte mit dem Knopf „Bewertung anfordern“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/bewertungen-dunkel.png"><img src="../bilder/artikel/bewertungen.png" alt="Bestellkarte mit dem Knopf „Bewertung anfordern“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Bestellkarte mit dem Knopf „Bewertung anfordern“ (erfundene Daten der Feinkost GmbH)*
+*Bestellkarte mit dem Knopf „Bewertung anfordern“ (erfundene Daten einer Beispielfirma)*
 
 teleint kann bei Amazon Bewertungen für deine Bestellungen anfordern. Amazon schickt dem Käufer dazu seine Standard-Mail. Du schreibst nichts selbst.
 

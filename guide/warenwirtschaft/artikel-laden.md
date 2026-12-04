@@ -2,9 +2,9 @@
 
 # Artikel laden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/warenwirtschaft/artikel-laden-dunkel.png"><img src="../bilder/warenwirtschaft/artikel-laden.png" alt="Reiter „Verbindung“ mit der Liste „Artikel aus Odoo“ und dem Fenster rechts (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/warenwirtschaft/artikel-laden-dunkel.png"><img src="../bilder/warenwirtschaft/artikel-laden.png" alt="Reiter „Verbindung“ mit der Liste „Artikel aus Odoo“ und dem Fenster rechts (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Reiter „Verbindung“ mit der Liste „Artikel aus Odoo“ und dem Fenster rechts (erfundene Daten der Feinkost GmbH)*
+*Reiter „Verbindung“ mit der Liste „Artikel aus Odoo“ und dem Fenster rechts (erfundene Daten einer Beispielfirma)*
 
 Wenn Odoo verbunden ist, lädt teleint die Stammdaten von selbst. Täglich liest es Artikel, Konten, Steuern, Journale, Partner und Lieferantenpreise. Den Bestand holt es zweimal pro Stunde. Auf Klick geht es sofort: im Cockpit mit **Neu laden**, wenn die Daten seit über 7 Tagen nicht geladen wurden.
 

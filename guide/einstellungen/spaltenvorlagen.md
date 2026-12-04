@@ -2,9 +2,9 @@
 
 # Spaltenvorlagen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/spaltenvorlagen-dunkel.png"><img src="../bilder/einstellungen/spaltenvorlagen.png" alt="Menü „Spaltenvorlagen“ mit Spaltenliste und Vorschau (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/spaltenvorlagen-dunkel.png"><img src="../bilder/einstellungen/spaltenvorlagen.png" alt="Menü „Spaltenvorlagen“ mit Spaltenliste und Vorschau (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Spaltenvorlagen“ mit Spaltenliste und Vorschau (erfundene Daten der Feinkost GmbH)*
+*Menü „Spaltenvorlagen“ mit Spaltenliste und Vorschau (erfundene Daten einer Beispielfirma)*
 
 Eine Spaltenvorlage legt den Aufbau von Datei-Exporten fest. Du brauchst sie für Exporte als CSV oder XLSX, etwa an deinen Steuerberater.
 

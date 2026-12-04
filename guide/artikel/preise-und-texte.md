@@ -2,9 +2,9 @@
 
 # Preise und Texte
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/preise-und-texte-dunkel.png"><img src="../bilder/artikel/preise-und-texte.png" alt="Fenster „Details & Übertragen“ mit Texten, Preis und 1-Klick Kanal-Übertragung (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/artikel/preise-und-texte-dunkel.png"><img src="../bilder/artikel/preise-und-texte.png" alt="Fenster „Details & Übertragen“ mit Texten, Preis und 1-Klick Kanal-Übertragung (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Fenster „Details & Übertragen“ mit Texten, Preis und 1-Klick Kanal-Übertragung (erfundene Daten der Feinkost GmbH)*
+*Fenster „Details & Übertragen“ mit Texten, Preis und 1-Klick Kanal-Übertragung (erfundene Daten einer Beispielfirma)*
 
 Preise und Texte hängen an jedem Angebot, also an der Kombination aus Kanal, Land und Variante. Auf der Seite **Artikel** öffnest du dazu in einer Zeile **Details & Übertragen**.
 

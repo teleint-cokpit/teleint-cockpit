@@ -2,9 +2,9 @@
 
 # Überblick Buchhaltung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-dunkel.png"><img src="../bilder/buchhaltung/ueberblick.png" alt="Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-dunkel.png"><img src="../bilder/buchhaltung/ueberblick.png" alt="Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (erfundene Daten der Feinkost GmbH)*
+*Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (erfundene Daten einer Beispielfirma)*
 
 Die Buchhaltung ist der Teil von teleint, in dem aus Marktplatz-Zahlen Buchungen für Odoo oder Dateien für deinen Steuerberater werden. Das Menü zeigt am Punkt **Buchhaltung** die Zahl der offenen KI-Belegvorschläge im Eingang.
 

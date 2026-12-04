@@ -2,9 +2,9 @@
 
 # Marktplätze
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/index-dunkel.png"><img src="../bilder/marktplaetze/index.png" alt="Menü „Marktplätze“ mit den Kacheln der verbundenen Marktplätze (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/index-dunkel.png"><img src="../bilder/marktplaetze/index.png" alt="Menü „Marktplätze“ mit den Kacheln der verbundenen Marktplätze (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Marktplätze“ mit den Kacheln der verbundenen Marktplätze (erfundene Daten der Feinkost GmbH)*
+*Menü „Marktplätze“ mit den Kacheln der verbundenen Marktplätze (erfundene Daten einer Beispielfirma)*
 
 Unter **Marktplätze** steht, wo du verkaufst. Nach dem Verbinden holt teleint deine Bestellungen. Je Marktplatz gibt es eigene Einstellungen und Schalter dafür, was teleint senden darf. Die Seiten dieses Bereichs erklären das Verbinden, jeden Marktplatz einzeln und die automatischen Läufe.
 

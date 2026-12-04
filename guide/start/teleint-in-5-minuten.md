@@ -2,9 +2,9 @@
 
 # teleint in 5 Minuten
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/teleint-in-5-minuten-dunkel.png"><img src="../bilder/start/teleint-in-5-minuten.png" alt="Das Menü von teleint mit allen Punkten, daneben das Cockpit der Feinkost GmbH (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/start/teleint-in-5-minuten-dunkel.png"><img src="../bilder/start/teleint-in-5-minuten.png" alt="Das Menü von teleint mit allen Punkten, daneben das Cockpit einer Beispielfirma (erfundene Daten)" width="100%"></picture>
 
-*Das Menü von teleint mit allen Punkten, daneben das Cockpit der Feinkost GmbH (erfundene Daten)*
+*Das Menü von teleint mit allen Punkten, daneben das Cockpit einer Beispielfirma (erfundene Daten)*
 
 teleint ist eine Software für Händler, die auf mehreren Marktplätzen verkaufen. Sie holt deine Bestellungen, Artikel und Abrechnungen an einen Ort. Sie rechnet dir aus, was am Ende wirklich übrig bleibt. Und sie bereitet Aufträge, Rechnungen und Buchungen für deine Warenwirtschaft vor.
 

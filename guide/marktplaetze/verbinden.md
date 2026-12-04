@@ -2,9 +2,9 @@
 
 # Marktplätze verbinden
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/verbinden-dunkel.png"><img src="../bilder/marktplaetze/verbinden.png" alt="Menü „Marktplätze“ mit dem Bereich „Amazon verbinden“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/verbinden-dunkel.png"><img src="../bilder/marktplaetze/verbinden.png" alt="Menü „Marktplätze“ mit dem Bereich „Amazon verbinden“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Marktplätze“ mit dem Bereich „Amazon verbinden“ (erfundene Daten der Feinkost GmbH)*
+*Menü „Marktplätze“ mit dem Bereich „Amazon verbinden“ (erfundene Daten einer Beispielfirma)*
 
 Die Seite **Marktplätze** trägt den Untertitel „Wo du verkaufst. Nach dem Verbinden holt Teleint die Bestellungen.“ Hinzufügen und Verbinden darf nur der Inhaber.
 

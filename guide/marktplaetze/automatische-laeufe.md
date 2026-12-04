@@ -2,9 +2,9 @@
 
 # Automatische Läufe
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/automatische-laeufe-dunkel.png"><img src="../bilder/marktplaetze/automatische-laeufe.png" alt="Kanal-Einstellungen mit dem Abschnitt „Shop & Synchronisation“ und dem Feld „Nächster Abruf“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/marktplaetze/automatische-laeufe-dunkel.png"><img src="../bilder/marktplaetze/automatische-laeufe.png" alt="Kanal-Einstellungen mit dem Abschnitt „Shop & Synchronisation“ und dem Feld „Nächster Abruf“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Kanal-Einstellungen mit dem Abschnitt „Shop & Synchronisation“ und dem Feld „Nächster Abruf“ (erfundene Daten der Feinkost GmbH)*
+*Kanal-Einstellungen mit dem Abschnitt „Shop & Synchronisation“ und dem Feld „Nächster Abruf“ (erfundene Daten einer Beispielfirma)*
 
 teleint holt vieles von selbst. Die Läufe überlappen sich nicht. Wenn nichts anderes dabeisteht, lesen sie nur.
 

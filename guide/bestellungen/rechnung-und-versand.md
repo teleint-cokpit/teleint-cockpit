@@ -2,9 +2,9 @@
 
 # Rechnung und Versand
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/rechnung-und-versand-dunkel.png"><img src="../bilder/bestellungen/rechnung-und-versand.png" alt="Bestellkarte mit dem Kasten „Versand & Rechnung“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/rechnung-und-versand-dunkel.png"><img src="../bilder/bestellungen/rechnung-und-versand.png" alt="Bestellkarte mit dem Kasten „Versand & Rechnung“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Bestellkarte mit dem Kasten „Versand & Rechnung“ (erfundene Daten der Feinkost GmbH)*
+*Bestellkarte mit dem Kasten „Versand & Rechnung“ (erfundene Daten einer Beispielfirma)*
 
 Auf der Bestellkarte gibt es den Kasten **Versand & Rechnung**. Dort erledigst du, was nach dem Auftrag kommt.
 

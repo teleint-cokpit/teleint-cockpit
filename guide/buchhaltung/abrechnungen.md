@@ -2,9 +2,9 @@
 
 # Abrechnungen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/abrechnungen-dunkel.png"><img src="../bilder/buchhaltung/abrechnungen.png" alt="Fenster „Abrechnung“ mit Geldfluss und Knopf „Als Entwurf an Odoo senden“ (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/abrechnungen-dunkel.png"><img src="../bilder/buchhaltung/abrechnungen.png" alt="Fenster „Abrechnung“ mit Geldfluss und Knopf „Als Entwurf an Odoo senden“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Fenster „Abrechnung“ mit Geldfluss und Knopf „Als Entwurf an Odoo senden“ (erfundene Daten der Feinkost GmbH)*
+*Fenster „Abrechnung“ mit Geldfluss und Knopf „Als Entwurf an Odoo senden“ (erfundene Daten einer Beispielfirma)*
 
 Unter **Abrechnungen** arbeitest du Monat für Monat. Die Abrechnungsseite ist für Amazon gebaut.
 

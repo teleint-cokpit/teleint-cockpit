@@ -2,9 +2,9 @@
 
 # KI
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/index-dunkel.png"><img src="../bilder/ki/index.png" alt="Menü „KI“ mit dem Reiter „Einstellungen und Rechte“ der Beispielfirma Feinkost GmbH" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/index-dunkel.png"><img src="../bilder/ki/index.png" alt="Menü „KI“ mit dem Reiter „Einstellungen und Rechte“ einer Beispielfirma (erfundene Daten)" width="100%"></picture>
 
-*Menü „KI“ mit dem Reiter „Einstellungen und Rechte“ der Beispielfirma Feinkost GmbH*
+*Menü „KI“ mit dem Reiter „Einstellungen und Rechte“ einer Beispielfirma (erfundene Daten)*
 
 In teleint arbeitet die KI, die du schon nutzt, zum Beispiel Claude oder ChatGPT. Was du in teleint kannst, kann auch deine KI. Welche Rechte sie bekommt, entscheidet der Inhaber. Die Seiten dieses Bereichs zeigen dir, wie du sie verbindest, steuerst und kontrollierst.
 

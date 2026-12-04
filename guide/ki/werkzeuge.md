@@ -2,9 +2,9 @@
 
 # Werkzeuge der KI
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/werkzeuge-dunkel.png"><img src="../bilder/ki/werkzeuge.png" alt="Eine KI-Antwort im Chat mit Link ins Cockpit und einer Vorschau-Nummer (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/ki/werkzeuge-dunkel.png"><img src="../bilder/ki/werkzeuge.png" alt="Eine KI-Antwort im Chat mit Link ins Cockpit und einer Vorschau-Nummer (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Eine KI-Antwort im Chat mit Link ins Cockpit und einer Vorschau-Nummer (erfundene Daten der Feinkost GmbH)*
+*Eine KI-Antwort im Chat mit Link ins Cockpit und einer Vorschau-Nummer (erfundene Daten einer Beispielfirma)*
 
 Deine KI arbeitet in teleint mit 78 Werkzeugen. Jedes davon hat teleint vorher getestet. Auf Odoo und deine Marktplätze greift die KI nie direkt zu. Sie arbeitet nur über diese Werkzeuge.
 

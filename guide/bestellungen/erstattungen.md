@@ -2,9 +2,9 @@
 
 # Erstattungen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/erstattungen-dunkel.png"><img src="../bilder/bestellungen/erstattungen.png" alt="Menü „Bestellungen“, Unterpunkt „Erstattungen“ mit der Liste (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/erstattungen-dunkel.png"><img src="../bilder/bestellungen/erstattungen.png" alt="Menü „Bestellungen“, Unterpunkt „Erstattungen“ mit der Liste (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Bestellungen“, Unterpunkt „Erstattungen“ mit der Liste (erfundene Daten der Feinkost GmbH)*
+*Menü „Bestellungen“, Unterpunkt „Erstattungen“ mit der Liste (erfundene Daten einer Beispielfirma)*
 
 Unter **Bestellungen** findest du in der Seitenleiste den Unterpunkt **Erstattungen**. Die Seite zeigt die importierten Erstattungen und Retouren deiner Marktplätze. Sie ist nur zum Lesen. Es gibt dort keine Knöpfe.
 

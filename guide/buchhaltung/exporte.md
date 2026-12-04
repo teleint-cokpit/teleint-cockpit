@@ -2,9 +2,9 @@
 
 # Exporte
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-dunkel.png"><img src="../bilder/buchhaltung/exporte.png" alt="Export-Vorschau mit Kennzahlen und Spalten (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-dunkel.png"><img src="../bilder/buchhaltung/exporte.png" alt="Export-Vorschau mit Kennzahlen und Spalten (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Export-Vorschau mit Kennzahlen und Spalten (erfundene Daten der Feinkost GmbH)*
+*Export-Vorschau mit Kennzahlen und Spalten (erfundene Daten einer Beispielfirma)*
 
 Hast du kein Odoo oder willst du Daten an deinen Steuerberater geben, erzeugt teleint Dateien. Du findest sie unter **Abrechnungen › Exporte**.
 

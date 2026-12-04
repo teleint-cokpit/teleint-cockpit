@@ -2,9 +2,9 @@
 
 # Versand und Lager
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-dunkel.png"><img src="../bilder/versand/versand-und-lager.png" alt="Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (erfundene Daten der Feinkost GmbH)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-dunkel.png"><img src="../bilder/versand/versand-und-lager.png" alt="Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (erfundene Daten einer Beispielfirma)" width="100%"></picture>
 
-*Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (erfundene Daten der Feinkost GmbH)*
+*Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (erfundene Daten einer Beispielfirma)*
 
 Der Untertitel der Seite lautet: „Was ein Paket wirklich kostet und was auf Lager liegt. Das fließt in Profit, Marge und jede Bestellkarte.“ Alle Preise dienen nur der Berechnung. Das Lager liest teleint nur. Den Bereich kann der Inhaber je Benutzer sperren. Dann verschwindet er aus dem Menü.
 
