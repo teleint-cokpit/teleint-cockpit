@@ -14,6 +14,10 @@ Hast du kein Odoo oder willst du Daten an deinen Steuerberater geben, erzeugt te
 
 Für CSV und Excel nutzt du den Schritt **Spaltenvorlage**. Dort legst du Spalten, Reihenfolge und Überschrift fest.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-2-dunkel.png"><img src="../bilder/buchhaltung/exporte-2.png" alt="Welches Programm, wie übergeben und Direkt buchen freigeben (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+
+*Welches Programm, wie übergeben und Direkt buchen freigeben (erfundene Daten einer Beispielfirma)*
+
 ## Die Formate
 
 - **DATEV** als Buchungsstapel (EXTF)

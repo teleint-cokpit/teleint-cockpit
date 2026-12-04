@@ -38,6 +38,10 @@ Dazu kommen die Monats-Ampel, die Seiten Regeln, Gebühren, Zuordnung und die Pr
 
 Der Bankstand kommt aus Odoo. teleint liest ihn nur.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-2-dunkel.png"><img src="../bilder/buchhaltung/ueberblick-2.png" alt="Was teleint darf und wohin jeder Vorgang geht (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+
+*Was teleint darf und wohin jeder Vorgang geht (erfundene Daten einer Beispielfirma)*
+
 ## So hilft dir die KI
 
 Schreib in den Chat: „Zeig mir, was im November in der Buchhaltung fehlt.“ Die KI nutzt dafür **abrechnungspunkte_ansehen** und fasst zusammen. Bei Buchungen legt sie zuerst eine Vorschau an. Gebucht wird nur mit der passenden Stufe, nach deinem „ja“, oder per Klick von dir.

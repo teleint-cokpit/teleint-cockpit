@@ -32,6 +32,10 @@ Knöpfe:
 - **+ Konto anlegen** und **+ Steuer anlegen:** nur in teleint
 - **Speichern**
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-2-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung-2.png" alt="Konten je Fall: Erlöse, Gebühren und Steuern, mit Vorschlägen aus Odoo (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+
+*Konten je Fall: Erlöse, Gebühren und Steuern, mit Vorschlägen aus Odoo (erfundene Daten einer Beispielfirma)*
+
 ## Einstellungen & Verlauf
 
 Die Gebührenarten stehen auch dort, in sechs Gruppen: FBA-Versand, Verkaufsprovisionen, Werbung, Erstattungen und Lager-Gutschriften, Rücklagen und Warenwert, Lagergebühren und Händler-Abo. Mit „alle offenen mit 1 Klick zuordnen“ füllst du offene Konten auf einmal. Das Abzeichen im Menü zeigt, wie viele Konten und Gebühren noch offen sind.

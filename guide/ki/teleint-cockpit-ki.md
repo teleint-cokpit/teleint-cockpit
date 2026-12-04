@@ -25,6 +25,18 @@ Du fragst so, wie du einen Mitarbeiter fragen würdest:
 
 Die KI antwortet in deiner Sprache und schickt bei jeder Antwort den direkten Link auf die passende Seite in Cockpit mit. Du musst also nichts suchen, um nachzusehen.
 
+### Ein Gespräch von Anfang bis Ende
+
+Beispiel mit erfundenen Zahlen: Du fragst „Was fehlt in meiner Buchhaltungs-Einrichtung?“ Die KI antwortet mit einer Liste, zum Beispiel drei Gebührenarten ohne Konto, und schickt den Link auf die passende Seite im Cockpit mit. Du schreibst: „Mach dafür Vorschläge.“ Sie legt eine Vorschau mit Nummer an. Darin steht je Zeile die Gebührenart, das Feld, was vorher war und was danach kommt. Noch ist nichts geändert. Du prüfst die Zeilen. Passt alles, schreibst du „ja“. Je nach Stufe führt die KI es aus, oder du klickst im Menü **KI** unter **KI-Änderungsvorschläge** auf **Ausführen**. Danach steht die Änderung in der Liste der erledigten. Hast du dich geirrt, klickst du auf **Zurücknehmen**.
+
+### Sätze, die du ausprobieren kannst
+
+- „Welche Artikel haben keinen Einkaufspreis?“
+- „Was hast du heute in meiner Firma gemacht?“
+- „Was darfst du bei mir?“
+- „Wo verliere ich beim Versand Geld?“
+- „Schau dir die offenen KI-Aufgaben an.“
+
 ## Vier Stufen: du bestimmst, wie weit die KI geht
 
 Für jeden Bereich, etwa Amazon, Buchhaltung, Artikel oder Versand, wählst du eine Stufe:
@@ -49,9 +61,17 @@ Große Aufträge, zum Beispiel viele Artikel oder ein ganzer Monat, laufen im Hi
 - Löschen in Odoo gibt es für die KI nicht.
 - Kundendaten sieht die KI nur gekürzt.
 
+### Was die Vorschau dir zeigt
+
+In der Vorschau steht je Zeile das Ziel, das Feld, der alte und der neue Wert. Sie gilt standardmäßig 24 Stunden, bei „Vorschläge gelten“ im Reiter **Einstellungen und Rechte** wählst du bis zu 7 Tage. Ist sie abgelaufen, legst du sie mit **Neu vorbereiten** neu an. Hat in der Zwischenzeit jemand dieselbe Zeile geändert, schreibt teleint sie nicht und markiert sie mit „geändert seit Vorschau“. Auch das Protokoll im Menü **KI** zeigt jeden Aufruf mit Zeit, Werkzeug und Ergebnis. Mehr dazu in [Änderungen](../ki/aenderungen.md) und im [Protokoll](../ki/protokoll.md).
+
 ## Mehrere Firmen
 
 Arbeitest du mit mehreren Firmen, nennt die KI vor jeder Änderung die Firma, in der sie gerade arbeitet. Jeder Aufruf sieht nur die Daten genau dieser einen Firma.
+
+## Was die KI nicht tut
+
+Auf Odoo und deine Marktplätze greift die KI nie direkt zu. Sie arbeitet nur mit den Werkzeugen, die teleint dafür bereitstellt. Heikle Schritte bleiben ein Klick von dir: Auftrag nach Odoo, Listenpreis, rückwirkender Einkaufspreis, neuer Artikel und Archivieren. Die Übersicht steht unter [Werkzeuge der KI](../ki/werkzeuge.md).
 
 ## So schließt du deine KI an
 
@@ -60,6 +80,8 @@ Arbeitest du mit mehreren Firmen, nennt die KI vor jeder Änderung die Firma, in
 3. Für jeden Bereich die Stufe wählen: Aus, Lesen, Entwurf oder Ändern.
 
 Danach fragst du deine KI am besten zuerst: „Was ist heute zu tun?“
+
+Der Ablauf im Einzelnen steht unter [KI verbinden](../ki/verbinden.md). Dort findest du auch die Zustimmungsseite, auf der du Firma und Rechte bestätigst.
 
 ## Häufige Fragen
 
@@ -77,6 +99,9 @@ Nur wenn du das für den Bereich erlaubt hast und ausdrücklich „buchen“ sag
 
 **Sieht die KI meine Kundendaten?**
 Nur gekürzt. Für ihre Arbeit reichen Bestellung, Artikel und Beträge.
+
+**Wo sehe ich, was die KI getan hat?**
+Im Menü **KI** im Reiter **Protokoll**. Dort steht jeder Aufruf, auch reines Lesen.
 
 **Welche Sprache spricht die KI?**
 Deine. Fragst du auf Deutsch, antwortet sie auf Deutsch, fragst du auf Englisch, auf Englisch.
