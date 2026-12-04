@@ -4,6 +4,8 @@
 
 *More time for family and friends.*
 
+**Odoo Amazon connector and MCP server in one:** teleint links Amazon Seller Central, TikTok Shop, Etsy and eBay (read) with Odoo 19 and with your AI. It turns the Amazon settlement report into bookings for Odoo or a DATEV export for your tax advisor, and shows the real profit per order.
+
 Connect Amazon, TikTok Shop and Etsy, and read your eBay offers. Teleint Cockpit brings together orders, stock levels, settlements and financial data, calculates your actual profit and runs your trading workflows, with or without an ERP. Your own AI (Claude, ChatGPT or your own agent) connects to it as a connector and works within the rights you give it.
 
 - **Marketplaces in one place:** Amazon, TikTok Shop and Etsy in one place, including several shops per marketplace.
