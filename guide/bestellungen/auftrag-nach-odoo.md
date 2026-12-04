@@ -2,9 +2,9 @@
 
 # Auftrag nach Odoo
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/auftrag-nach-odoo-dunkel.png"><img src="../bilder/bestellungen/auftrag-nach-odoo.png" alt="Bestellkarte mit dem Kasten „Auftrag & Lieferant“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/auftrag-nach-odoo-dunkel.png"><img src="../bilder/bestellungen/auftrag-nach-odoo.png" alt="Bestellkarte mit dem Kasten „Auftrag & Lieferant“ (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Bestellkarte mit dem Kasten „Auftrag & Lieferant“ (erfundene Daten einer Beispielfirma)*
+*Bestellkarte mit dem Kasten „Auftrag & Lieferant“ (Test-Firma, Kundendaten ausgegraut)*
 
 Aus einer Bestellung kann teleint in Odoo einen Auftrag machen. Das geht bei TikTok und Etsy. Amazon-Bestellungen holt Odoo selbst. teleint legt dort keine Aufträge an und gleicht sie nur ab.
 

@@ -2,9 +2,9 @@
 
 # Regeln
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/regeln-dunkel.png"><img src="../bilder/buchhaltung/regeln.png" alt="Seite „Regeln“ mit Ablauf-Regeln und Steuer-zu-Erlöskonto (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/regeln-dunkel.png"><img src="../bilder/buchhaltung/regeln.png" alt="Seite „Regeln“ mit Ablauf-Regeln und Steuer-zu-Erlöskonto (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Seite „Regeln“ mit Ablauf-Regeln und Steuer-zu-Erlöskonto (erfundene Daten einer Beispielfirma)*
+*Seite „Regeln“ mit Ablauf-Regeln und Steuer-zu-Erlöskonto (Test-Firma, Kundendaten ausgegraut)*
 
 Regeln sagen teleint, was von selbst geschehen soll. Du schaltest jede Regel einzeln ein oder aus. Mitgelieferte Vorlagen sind zuerst aus.
 

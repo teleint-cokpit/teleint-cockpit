@@ -2,9 +2,9 @@
 
 # Versand und Lager
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-dunkel.png"><img src="../bilder/versand/versand-und-lager.png" alt="Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-dunkel.png"><img src="../bilder/versand/versand-und-lager.png" alt="Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (erfundene Daten einer Beispielfirma)*
+*Menü „Versand & Lager“ mit Statusband, Kennzahlen und Preistabelle (Test-Firma, Kundendaten ausgegraut)*
 
 Der Untertitel der Seite lautet: „Was ein Paket wirklich kostet und was auf Lager liegt. Das fließt in Profit, Marge und jede Bestellkarte.“ Alle Preise dienen nur der Berechnung. Es wird nichts an Amazon, Odoo oder den Lieferanten gesendet. Das Lager liest teleint nur. Den Bereich kann der Inhaber je Benutzer sperren. Dann verschwindet er aus dem Menü.
 
@@ -29,9 +29,9 @@ Eine neue Zeile braucht Paketdienst oder Lieferant, Land, „Bis kg“ und „Pr
 - „Land: zwei Buchstaben, z. B. DE, oder leer.“: Korrigiere das Länderkürzel.
 - „Diese Gewichtsstufe gibt es schon.“: Für diese Kombination gibt es schon eine Zeile. Ändere sie dort.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-2-dunkel.png"><img src="../bilder/versand/versand-und-lager-2.png" alt="FBA (Amazon-Lager) und eigener Versand aus dem Odoo-Lager, je mit Ländern und Preisen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-2-dunkel.png"><img src="../bilder/versand/versand-und-lager-2.png" alt="FBA (Amazon-Lager) und eigener Versand aus dem Odoo-Lager, je mit Ländern und Preisen (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*FBA (Amazon-Lager) und eigener Versand aus dem Odoo-Lager, je mit Ländern und Preisen (erfundene Daten einer Beispielfirma)*
+*FBA (Amazon-Lager) und eigener Versand aus dem Odoo-Lager, je mit Ländern und Preisen (Test-Firma, Kundendaten ausgegraut)*
 
 ### Ein Beispiel für den Eigenversand
 
@@ -51,9 +51,9 @@ Hier stehen die **Etsy Versandprofile** und die **Amazon Versandvorlagen**. Bei 
 
 Ändern darfst du die Preise, wenn du Schreibrecht im Bereich Versand hast.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-3-dunkel.png"><img src="../bilder/versand/versand-und-lager-3.png" alt="Dropshipping je Lieferant und die Amazon-Versandvorlagen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/versand/versand-und-lager-3-dunkel.png"><img src="../bilder/versand/versand-und-lager-3.png" alt="Dropshipping je Lieferant und die Amazon-Versandvorlagen (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Dropshipping je Lieferant und die Amazon-Versandvorlagen (erfundene Daten einer Beispielfirma)*
+*Dropshipping je Lieferant und die Amazon-Versandvorlagen (Test-Firma, Kundendaten ausgegraut)*
 
 ## Von wo versendet wird
 

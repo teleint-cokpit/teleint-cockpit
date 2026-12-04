@@ -2,9 +2,9 @@
 
 # Liste und Filter
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/liste-und-filter-dunkel.png"><img src="../bilder/bestellungen/liste-und-filter.png" alt="Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/liste-und-filter-dunkel.png"><img src="../bilder/bestellungen/liste-und-filter.png" alt="Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (erfundene Daten einer Beispielfirma)*
+*Menü „Bestellungen“ mit Reitern, Kacheln und Filterleiste (Test-Firma, Kundendaten ausgegraut)*
 
 Die Seite **Bestellungen** trägt den Untertitel „Alle Marktplätze und deine Aufträge in Odoo“. Alle Rollen sehen nur die Bestellungen der eigenen Firma. Die Liste ist zum Lesen. Aktionen machst du auf der Bestellkarte.
 
@@ -32,9 +32,9 @@ Jede Bestellung hat eine Zeile mit diesen Spalten: Nr., Marktplatz, Kunde, Artik
 
 Klappe eine Zeile auf, siehst du vier Kästen: Bestellung, Auftrag & Lieferant, Versand & Rechnung und Verlauf. Bei verbundener Warenwirtschaft heißt der letzte Kasten Buchhaltung. Was du in den Kästen tust, steht in [Auftrag nach Odoo](../bestellungen/auftrag-nach-odoo.md) und [Rechnung und Versand](../bestellungen/rechnung-und-versand.md).
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/bestellung-aufgeklappt-dunkel.png"><img src="../bilder/bestellungen/bestellung-aufgeklappt.png" alt="Eine Bestellung aufgeklappt: die vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/bestellung-aufgeklappt-dunkel.png"><img src="../bilder/bestellungen/bestellung-aufgeklappt.png" alt="Eine Bestellung aufgeklappt: die vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Eine Bestellung aufgeklappt: die vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (erfundene Daten einer Beispielfirma)*
+*Eine Bestellung aufgeklappt: die vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (Test-Firma, Kundendaten ausgegraut)*
 
 ## Die Stände im Klartext
 
@@ -62,9 +62,9 @@ Die Suche findet Name, Bestellnummer, SKU und Sendungsnummer. Mit **Versand** un
 
 Unter der Liste steht „x von y Bestellungen“ und „Zuletzt geholt: …“ oder „Automatik ist aus“.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/liste-und-filter-2-dunkel.png"><img src="../bilder/bestellungen/liste-und-filter-2.png" alt="Die Bestellliste mit Marktplatz, Land, Artikel, Versand, Status und Betrag (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/liste-und-filter-2-dunkel.png"><img src="../bilder/bestellungen/liste-und-filter-2.png" alt="Die Bestellliste mit Marktplatz, Land, Artikel, Versand, Status und Betrag (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Die Bestellliste mit Marktplatz, Land, Artikel, Versand, Status und Betrag (erfundene Daten einer Beispielfirma)*
+*Die Bestellliste mit Marktplatz, Land, Artikel, Versand, Status und Betrag (Test-Firma, Kundendaten ausgegraut)*
 
 Passt nichts zu deiner Auswahl, steht dort „Keine Bestellungen für diese Auswahl.“ Mit **Alle Filter zurücksetzen** startest du neu.
 

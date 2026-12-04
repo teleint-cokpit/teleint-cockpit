@@ -2,9 +2,9 @@
 
 # Firma
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/firma-dunkel.png"><img src="../bilder/einstellungen/firma.png" alt="Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/firma-dunkel.png"><img src="../bilder/einstellungen/firma.png" alt="Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (erfundene Daten einer Beispielfirma)*
+*Menü „Einstellungen“, Reiter „Firma“ mit den Firmendaten (Test-Firma, Kundendaten ausgegraut)*
 
 Der Reiter **Firma** verweist auf die Firmenprofil-Seite. Ändern darf sie nur der Inhaber. Die Angaben brauchst du an mehreren Stellen: Die Anschrift steht auf deinen Abo-Rechnungen, und die Frist für Empfängeradressen schützt die Daten deiner Kunden.
 

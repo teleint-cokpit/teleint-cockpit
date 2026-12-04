@@ -2,9 +2,9 @@
 
 # Meldungen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/meldungen-dunkel.png"><img src="../bilder/buchhaltung/meldungen.png" alt="Fenster „Zeilen des Steuerberichts“ mit Fallart und Meldeschema (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/meldungen-dunkel.png"><img src="../bilder/buchhaltung/meldungen.png" alt="Fenster „Zeilen des Steuerberichts“ mit Fallart und Meldeschema (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Fenster „Zeilen des Steuerberichts“ mit Fallart und Meldeschema (erfundene Daten einer Beispielfirma)*
+*Fenster „Zeilen des Steuerberichts“ mit Fallart und Meldeschema (Test-Firma, Kundendaten ausgegraut)*
 
 teleint liefert Bausteine für deine Meldungen. Eine Meldung selbst gibt teleint nicht ab. Diese Seite beschreibt, welche Zahlen du bekommst.
 

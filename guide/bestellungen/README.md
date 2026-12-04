@@ -2,9 +2,9 @@
 
 # Bestellungen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/index-dunkel.png"><img src="../bilder/bestellungen/index.png" alt="Eine Bestellung aufgeklappt mit den vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/bestellungen/index-dunkel.png"><img src="../bilder/bestellungen/index.png" alt="Eine Bestellung aufgeklappt mit den vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Eine Bestellung aufgeklappt mit den vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (erfundene Daten einer Beispielfirma)*
+*Eine Bestellung aufgeklappt mit den vier Kästen Bestellung, Auftrag & Lieferant, Versand & Rechnung und Buchhaltung (Test-Firma, Kundendaten ausgegraut)*
 
 Unter **Bestellungen** liegen alle Marktplätze und deine Aufträge in Odoo in einer Liste. Jede Bestellung hat eine Karte. Dort legst du den Auftrag in Odoo an, trägst die Sendungsnummer ein und erstellst die Rechnung als Entwurf. Die Seiten dieses Bereichs zeigen dir die Liste und die Filter, den Weg der Bestellung nach Odoo, Rechnung und Versand sowie die Erstattungen.
 

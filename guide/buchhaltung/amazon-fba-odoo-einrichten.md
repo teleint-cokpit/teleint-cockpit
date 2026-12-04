@@ -2,9 +2,9 @@
 
 # Amazon FBA in Odoo einrichten
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/amazon-fba-odoo-einrichten-dunkel.png"><img src="../bilder/buchhaltung/amazon-fba-odoo-einrichten.png" alt="„Zuordnung Buchhaltung – Odoo“ mit Konten und Steuern je Fall (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/amazon-fba-odoo-einrichten-dunkel.png"><img src="../bilder/buchhaltung/amazon-fba-odoo-einrichten.png" alt="„Zuordnung Buchhaltung – Odoo“ mit Konten und Steuern je Fall (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*„Zuordnung Buchhaltung – Odoo“ mit Konten und Steuern je Fall (erfundene Daten einer Beispielfirma)*
+*„Zuordnung Buchhaltung – Odoo“ mit Konten und Steuern je Fall (Test-Firma, Kundendaten ausgegraut)*
 
 Wir kennen das Gefühl. Als wir unser eigenes Familiengeschäft auf Amazon FBA umgestellt haben, saßen wir zwei Wochen lang abends am Küchentisch und haben die richtige Einstellung in Odoo gesucht. Unser Odoo-Partner wusste es nicht, und auch die KI aus dem Internet konnte nur raten. Diese zwei Wochen wollen wir dir ersparen. Darum steht hier alles so, wie wir es heute selbst machen, Schritt für Schritt und in Ruhe.
 

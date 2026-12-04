@@ -2,9 +2,9 @@
 
 # Eingang
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/eingang-dunkel.png"><img src="../bilder/buchhaltung/eingang.png" alt="Eingang mit Liste und Belegansicht „So wird gebucht“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/eingang-dunkel.png"><img src="../bilder/buchhaltung/eingang.png" alt="Eingang mit Liste und Belegansicht „So wird gebucht“ (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Eingang mit Liste und Belegansicht „So wird gebucht“ (erfundene Daten einer Beispielfirma)*
+*Eingang mit Liste und Belegansicht „So wird gebucht“ (Test-Firma, Kundendaten ausgegraut)*
 
 Unter **Buchhaltung › Ein- und Ausgang** schaltest du auf **Eingang** um. Dort liegen deine Eingangsrechnungen.
 

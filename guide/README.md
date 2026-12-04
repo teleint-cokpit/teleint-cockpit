@@ -3,7 +3,7 @@
 Schritt für Schritt erklärt: Bestellungen, Artikel, Marktplätze, Odoo, Versand, Buchhaltung und deine KI. Aufgebaut wie das Menü in teleint.
 Online lesen: https://www.teleint.com/ratgeber · Das KI-Buch: https://www.teleint.com/ki-buch
 
-Alle Bilder zeigen teleint (englische Oberfläche) mit erfundenen Beispieldaten.
+Die Bilder zeigen teleint (englische Oberfläche) mit unserer Test-Firma (Kundendaten ausgegraut) oder mit erfundenen Beispieldaten.
 
 ## Inhalt
 

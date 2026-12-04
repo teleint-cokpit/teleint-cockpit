@@ -2,9 +2,9 @@
 
 # Buchhaltung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/index-dunkel.png"><img src="../bilder/buchhaltung/index.png" alt="Menü „Buchhaltung“ mit der Monats-Ampel einer Beispielfirma (erfundene Daten)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/index-dunkel.png"><img src="../bilder/buchhaltung/index.png" alt="Menü „Buchhaltung“ mit der Monats-Ampel (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Menü „Buchhaltung“ mit der Monats-Ampel einer Beispielfirma (erfundene Daten)*
+*Menü „Buchhaltung“ mit der Monats-Ampel (Test-Firma, Kundendaten ausgegraut)*
 
 Im Menü **Buchhaltung** bereitet teleint vor, was deine Buchhaltung braucht: Amazon-Abrechnungen, Eingangs- und Ausgangsrechnungen, Gebührenbelege und Exporte. Das führende System ist Odoo. Hast du keins, erstellt teleint Dateien für deine Buchhaltung.
 

@@ -2,9 +2,9 @@
 
 # Ausgang
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ausgang-dunkel.png"><img src="../bilder/buchhaltung/ausgang.png" alt="Ausgang mit Filtern und Kasten „So wird gebucht“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ausgang-dunkel.png"><img src="../bilder/buchhaltung/ausgang.png" alt="Ausgang mit Filtern und Kasten „So wird gebucht“ (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Ausgang mit Filtern und Kasten „So wird gebucht“ (erfundene Daten einer Beispielfirma)*
+*Ausgang mit Filtern und Kasten „So wird gebucht“ (Test-Firma, Kundendaten ausgegraut)*
 
 Unter **Buchhaltung › Ein- und Ausgang** schaltest du auf **Ausgang** um. Dort prüfst du Amazon-Rechnungen, Onlineshop- und TikTok-Verkäufe und B2B-Rechnungen, bevor sie an Odoo gehen.
 

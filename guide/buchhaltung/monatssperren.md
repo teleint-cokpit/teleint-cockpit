@@ -2,9 +2,9 @@
 
 # Monatssperren
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/monatssperren-dunkel.png"><img src="../bilder/buchhaltung/monatssperren.png" alt="Liste „Monatssperren“ mit Monat, Benutzer und „Gesperrt am“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/monatssperren-dunkel.png"><img src="../bilder/buchhaltung/monatssperren.png" alt="Liste „Monatssperren“ mit Monat, Benutzer und „Gesperrt am“ (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Liste „Monatssperren“ mit Monat, Benutzer und „Gesperrt am“ (erfundene Daten einer Beispielfirma)*
+*Liste „Monatssperren“ mit Monat, Benutzer und „Gesperrt am“ (Test-Firma, Kundendaten ausgegraut)*
 
 Mit einer Monatssperre schließt du einen Monat in teleint ab. Du findest sie als **Monatssperren** (Schloss) unter **Abrechnungen**.
 

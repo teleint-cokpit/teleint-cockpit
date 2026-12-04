@@ -2,9 +2,9 @@
 
 # Überblick Buchhaltung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-dunkel.png"><img src="../bilder/buchhaltung/ueberblick.png" alt="Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-dunkel.png"><img src="../bilder/buchhaltung/ueberblick.png" alt="Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (erfundene Daten einer Beispielfirma)*
+*Buchhaltung mit Streifen, linker Leiste und Monats-Ampel (Test-Firma, Kundendaten ausgegraut)*
 
 Die Buchhaltung ist der Teil von teleint, in dem aus Marktplatz-Zahlen Buchungen für Odoo oder Dateien für deinen Steuerberater werden. Das Menü zeigt am Punkt **Buchhaltung** die Zahl der offenen KI-Belegvorschläge im Eingang.
 
@@ -38,9 +38,9 @@ Dazu kommen die Monats-Ampel, die Seiten Regeln, Gebühren, Zuordnung und die Pr
 
 Der Bankstand kommt aus Odoo. teleint liest ihn nur.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-2-dunkel.png"><img src="../bilder/buchhaltung/ueberblick-2.png" alt="Was teleint darf und wohin jeder Vorgang geht (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/ueberblick-2-dunkel.png"><img src="../bilder/buchhaltung/ueberblick-2.png" alt="Was teleint darf und wohin jeder Vorgang geht (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Was teleint darf und wohin jeder Vorgang geht (erfundene Daten einer Beispielfirma)*
+*Was teleint darf und wohin jeder Vorgang geht (Test-Firma, Kundendaten ausgegraut)*
 
 ## So hilft dir die KI
 

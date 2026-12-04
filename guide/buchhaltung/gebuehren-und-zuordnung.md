@@ -2,9 +2,9 @@
 
 # Gebühren und Zuordnung
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung.png" alt="Seite „Gebühren“ mit „Gebühren ohne Konto“ (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung.png" alt="Seite „Gebühren“ mit „Gebühren ohne Konto“ (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Seite „Gebühren“ mit „Gebühren ohne Konto“ (erfundene Daten einer Beispielfirma)*
+*Seite „Gebühren“ mit „Gebühren ohne Konto“ (Test-Firma, Kundendaten ausgegraut)*
 
 Jede Gebühr braucht ein Konto. Ohne Konto geht die Abrechnung nicht raus. Dafür gibt es die Seiten **Gebühren** und **Zuordnung**.
 
@@ -32,9 +32,9 @@ Knöpfe:
 - **+ Konto anlegen** und **+ Steuer anlegen:** nur in teleint
 - **Speichern**
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-2-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung-2.png" alt="Konten je Fall: Erlöse, Gebühren und Steuern, mit Vorschlägen aus Odoo (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/gebuehren-und-zuordnung-2-dunkel.png"><img src="../bilder/buchhaltung/gebuehren-und-zuordnung-2.png" alt="Konten je Fall: Erlöse, Gebühren und Steuern, mit Vorschlägen aus Odoo (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Konten je Fall: Erlöse, Gebühren und Steuern, mit Vorschlägen aus Odoo (erfundene Daten einer Beispielfirma)*
+*Konten je Fall: Erlöse, Gebühren und Steuern, mit Vorschlägen aus Odoo (Test-Firma, Kundendaten ausgegraut)*
 
 ## Einstellungen & Verlauf
 

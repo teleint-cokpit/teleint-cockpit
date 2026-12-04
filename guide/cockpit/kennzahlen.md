@@ -2,9 +2,9 @@
 
 # Kennzahlen im Cockpit
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/kennzahlen-dunkel.png"><img src="../bilder/cockpit/kennzahlen.png" alt="Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/kennzahlen-dunkel.png"><img src="../bilder/cockpit/kennzahlen.png" alt="Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (erfundene Daten einer Beispielfirma)*
+*Cockpit „Übersicht & Finanz-Cockpit“ mit den vier Kennzahlen und dem Verlauf (Test-Firma, Kundendaten ausgegraut)*
 
 Das Cockpit trägt die Überschrift „Übersicht & Finanz-Cockpit“. Es zeigt Kennzahlen über alle Marktplätze, Einkaufskosten, Gebühren und Deckungsbeitrag. Die Zahlen kommen aus deinen Daten in teleint. Die Seite liest nur.
 
@@ -74,9 +74,9 @@ Gibt es nichts zu tun, steht dort „✓ Nichts zu tun“.
 
 Jede Karte hat ein Etikett für den Bereich, zum Beispiel Buchhaltung, Einrichtung, Bestellungen oder Teleint. Über der Liste steht, wie viele Punkte offen sind.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/kennzahlen-2-dunkel.png"><img src="../bilder/cockpit/kennzahlen-2.png" alt="Cockpit unten: „Was ist zu tun?“, Fulfillment- und Odoo-Bestand, Top-Artikel nach Netto-Profit und die letzten Bestellungen (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/cockpit/kennzahlen-2-dunkel.png"><img src="../bilder/cockpit/kennzahlen-2.png" alt="Cockpit unten: „Was ist zu tun?“, Fulfillment- und Odoo-Bestand, Top-Artikel nach Netto-Profit und die letzten Bestellungen (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Cockpit unten: „Was ist zu tun?“, Fulfillment- und Odoo-Bestand, Top-Artikel nach Netto-Profit und die letzten Bestellungen (erfundene Daten einer Beispielfirma)*
+*Cockpit unten: „Was ist zu tun?“, Fulfillment- und Odoo-Bestand, Top-Artikel nach Netto-Profit und die letzten Bestellungen (Test-Firma, Kundendaten ausgegraut)*
 
 ## Top-Artikel nach Netto-Profit
 

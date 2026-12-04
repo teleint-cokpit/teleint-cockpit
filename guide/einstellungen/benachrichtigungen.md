@@ -2,9 +2,9 @@
 
 # Benachrichtigungen
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/benachrichtigungen-dunkel.png"><img src="../bilder/einstellungen/benachrichtigungen.png" alt="Menü „Benachrichtigungen“ mit Schaltern je Ereignis (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/einstellungen/benachrichtigungen-dunkel.png"><img src="../bilder/einstellungen/benachrichtigungen.png" alt="Menü „Benachrichtigungen“ mit Schaltern je Ereignis (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Menü „Benachrichtigungen“ mit Schaltern je Ereignis (erfundene Daten einer Beispielfirma)*
+*Menü „Benachrichtigungen“ mit Schaltern je Ereignis (Test-Firma, Kundendaten ausgegraut)*
 
 Die Seite **Benachrichtigungen** gilt nur für dich, je Benutzer und Firma. Push kommt auf das Handy oder den PC, auf dem du teleint als App hast. Für jedes Ereignis gibt es zwei Schalter: **Push** und **E-Mail**.
 

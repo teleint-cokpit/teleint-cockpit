@@ -2,9 +2,9 @@
 
 # Exporte
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-dunkel.png"><img src="../bilder/buchhaltung/exporte.png" alt="Export-Vorschau mit Kennzahlen und Spalten (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-dunkel.png"><img src="../bilder/buchhaltung/exporte.png" alt="Export-Vorschau mit Kennzahlen und Spalten (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Export-Vorschau mit Kennzahlen und Spalten (erfundene Daten einer Beispielfirma)*
+*Export-Vorschau mit Kennzahlen und Spalten (Test-Firma, Kundendaten ausgegraut)*
 
 Hast du kein Odoo oder willst du Daten an deinen Steuerberater geben, erzeugt teleint Dateien. Du findest sie unter **Abrechnungen › Exporte**.
 
@@ -14,9 +14,9 @@ Hast du kein Odoo oder willst du Daten an deinen Steuerberater geben, erzeugt te
 
 Für CSV und Excel nutzt du den Schritt **Spaltenvorlage**. Dort legst du Spalten, Reihenfolge und Überschrift fest.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-2-dunkel.png"><img src="../bilder/buchhaltung/exporte-2.png" alt="Welches Programm, wie übergeben und Direkt buchen freigeben (erfundene Daten einer Beispielfirma)" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="../bilder/buchhaltung/exporte-2-dunkel.png"><img src="../bilder/buchhaltung/exporte-2.png" alt="Welches Programm, wie übergeben und Direkt buchen freigeben (Test-Firma, Kundendaten ausgegraut)" width="100%"></picture>
 
-*Welches Programm, wie übergeben und Direkt buchen freigeben (erfundene Daten einer Beispielfirma)*
+*Welches Programm, wie übergeben und Direkt buchen freigeben (Test-Firma, Kundendaten ausgegraut)*
 
 ## Die Formate
 
