@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "teleint": {
+      "type": "http",
+      "url": "https://app.teleint.com/mcp"
+    }
+  }
+}
