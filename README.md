@@ -10,7 +10,7 @@ Connect Amazon, TikTok Shop and Etsy, and read your eBay offers. Teleint Cockpit
 - **Settlements:** Read payouts from every marketplace by month and tick off open items.
 - **Real profit:** Fees, shipping, FBA and purchasing per order, product and country.
 - **AI with approval:** Claude, ChatGPT or your own agents read along and only make changes after your “yes”.
-- **With or without an ERP:** Odoo 16–19 in draft mode or a DATEV/CSV file for your tax advisor.
+- **With or without an ERP:** Odoo 19 in draft mode or a DATEV/CSV file for your tax advisor.
 - **Multiple companies:** For sellers, agencies and businesses with several companies and shops.
 
 Start: https://app.teleint.com/registrieren · [View the interface](https://www.teleint.com/en) · Deutsch: [LIESMICH.md](LIESMICH.md)
@@ -90,7 +90,7 @@ Marketplace, customer, item, shipping method, status and result side by side. Un
 - Plain-language cash flow: customer revenue − fees = bank receipt
 - Export formats: DATEV, CSV and Excel
 
-## Native integration for Odoo 16–19
+## Native integration for Odoo 19
 
 The lightweight companion module `teleint_connector` connects directly to the standard objects of Odoo Community and Enterprise, without bending your Odoo core. Request the module: support@teleint.com
 
@@ -317,7 +317,7 @@ Yes. For each product you can set whether it ships from your own Odoo warehouse,
 Yes. Odoo remains your only master data system. Teleint reads your existing products, variants (for example different pack sizes), EAN codes and purchase prices from Odoo and connects them with Amazon, TikTok Shop and Etsy. eBay offers are read.
 
 **Which Odoo versions are supported?**
-Odoo 16–19, as stated on https://www.teleint.com. If you use another version, get in touch with us: support@teleint.com.
+Odoo 19. If you use another version, get in touch with us: support@teleint.com.
 
 **Is the code private?**
 Yes. This repository holds the documentation of the connector. teleint runs the server, so there is nothing to install on your side.

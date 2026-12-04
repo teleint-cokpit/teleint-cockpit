@@ -10,7 +10,7 @@ Verbinde Amazon, TikTok Shop und Etsy und lies deine eBay-Angebote. Teleint Cock
 - **Abrechnungen:** Auszahlungen aller Marktplätze je Monat lesen und offene Punkte abhaken.
 - **Echter Gewinn:** Gebühren, Versand, FBA und Einkauf je Bestellung, Artikel und Land.
 - **KI mit Freigabe:** Claude, ChatGPT oder eigene Agenten lesen mit und ändern nur nach deinem „ja“.
-- **Mit oder ohne ERP:** Odoo 16–19 im Entwurf-Modus oder DATEV-/CSV-Datei für den Steuerberater.
+- **Mit oder ohne ERP:** Odoo 19 im Entwurf-Modus oder DATEV-/CSV-Datei für den Steuerberater.
 - **Mehrere Firmen:** Für Händler, Agenturen und Unternehmen mit mehreren Firmen und Shops.
 
 Start: https://app.teleint.com/registrieren · [Oberfläche ansehen](https://www.teleint.com) · English: [README.md](README.md)
@@ -90,7 +90,7 @@ Marktplatz, Kunde, Artikel, Versandweg, Stand und Ergebnis stehen nebeneinander.
 - Klartext-Geldfluss: Kundenumsatz − Gebühren = Bankeingang
 - Exportformate: DATEV, CSV und Excel
 
-## Native Integration für Odoo 16–19
+## Native Integration für Odoo 19
 
 Das leichtgewichtige Begleitmodul `teleint_connector` dockt direkt an die Standard-Objekte von Odoo Community und Enterprise an, ohne deinen Odoo-Kern zu verbiegen. Modul anfordern: support@teleint.com
 
@@ -317,7 +317,7 @@ Ja. Du kannst für jeden Artikel festlegen, ob er aus deinem eigenen Odoo-Lager,
 Ja. Odoo bleibt dein alleiniges Stammdaten-System. Teleint liest deine bestehenden Artikel, Varianten (zum Beispiel verschiedene Packungsgrößen), EAN-Codes und Einkaufspreise aus Odoo und verbindet sie mit Amazon, TikTok Shop und Etsy. Bei eBay werden Angebote gelesen.
 
 **Welche Odoo-Versionen werden unterstützt?**
-Odoo 16–19, so steht es auf https://www.teleint.com. Nutzt du eine andere Version, melde dich bei uns: support@teleint.com.
+Odoo 19. Nutzt du eine andere Version, melde dich bei uns: support@teleint.com.
 
 **Ist der Code privat?**
 Ja. Dieses Repository enthält die Beschreibung der Anbindung. Den Server betreibt teleint, bei dir ist nichts zu installieren.
