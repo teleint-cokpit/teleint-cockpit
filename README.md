@@ -15,7 +15,7 @@ Connect Amazon, TikTok Shop and Etsy, and read your eBay offers. Teleint Cockpit
 - **With or without an ERP:** Odoo 19 in draft mode or a DATEV/CSV file for your tax advisor.
 - **Multiple companies:** For sellers, agencies and businesses with several companies and shops.
 
-Start: https://app.teleint.com/registrieren · [View the interface](https://www.teleint.com/en) · Deutsch: [LIESMICH.md](LIESMICH.md)
+Why we built it: [Our story as sellers](OUR-STORY.md) · Start: https://app.teleint.com/registrieren · [View the interface](https://www.teleint.com/en) · Deutsch: [LIESMICH.md](LIESMICH.md)
 
 This repository contains the documentation of the connector. The server itself is run by teleint; there is nothing to install. The source code is private.
 

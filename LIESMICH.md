@@ -15,7 +15,7 @@ Verbinde Amazon, TikTok Shop und Etsy und lies deine eBay-Angebote. Teleint Cock
 - **Mit oder ohne ERP:** Odoo 19 im Entwurf-Modus oder DATEV-/CSV-Datei für den Steuerberater.
 - **Mehrere Firmen:** Für Händler, Agenturen und Unternehmen mit mehreren Firmen und Shops.
 
-Start: https://app.teleint.com/registrieren · [Oberfläche ansehen](https://www.teleint.com) · English: [README.md](README.md)
+Warum wir es gebaut haben: [Unsere Geschichte](https://www.teleint.com/ratgeber/start/odoo-richtig-starten) · Start: https://app.teleint.com/registrieren · [Oberfläche ansehen](https://www.teleint.com) · English: [README.md](README.md)
 
 Dieses Repository enthält die Beschreibung der Anbindung. Den Server betreibt teleint, installieren musst du nichts. Der Quellcode ist privat.
 
